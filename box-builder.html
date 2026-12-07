@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Build Your Box | Royal Ice-Cream</title>
+  <meta name="description" content="Customise your ice-cream box — choose container, flavours and quantities. Live total in ₹." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Royal <span>Ice-Cream</span></a>
+      <button class="menu-toggle" data-menu-toggle aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="box-builder.html" class="active">Build Your Box</a>
+        <a href="story.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn-icon" data-theme-toggle aria-label="Toggle theme" type="button"></button>
+        <a href="box-builder.html" class="btn-icon" aria-label="Your ice-cream box">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="badge" data-box-badge style="display:none">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1 class="section-title">Build Your Box</h1>
+      <p class="section-sub">Pick a container, add scoops, adjust quantities and see your live total. Items you added from the Menu appear here too.</p>
+
+      <div class="builder-layout">
+        <div>
+          <div class="option-group">
+            <h3>1. Choose container</h3>
+            <div id="container-options" class="option-cards"></div>
+          </div>
+
+          <div class="option-group">
+            <h3>2. Add flavours & quantities</h3>
+            <div id="flavour-list"></div>
+          </div>
+        </div>
+
+        <aside class="summary-card">
+          <h3>Your Box</h3>
+          <div id="summary-list" class="summary-list"></div>
+          <div id="summary-total" class="summary-total">
+            <span>Total</span><span>₹0</span>
+          </div>
+          <button type="button" id="submit-order" class="btn btn-primary btn-block" disabled>Submit Sample Order</button>
+          <div id="order-confirm" class="confirm-msg" role="status"></div>
+          <p class="mt-1" style="font-size:0.8rem;color:var(--text-muted);text-align:center">
+            Demo only — no payment is processed.
+          </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">Royal Ice-Cream</div>
+      <div class="footer-links">
+        <a href="menu.html">Menu</a>
+        <a href="box-builder.html">Build Your Box</a>
+        <a href="story.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-copy">© 2026 Royal Ice-Cream. All rights reserved. Prices in ₹.</div>
+    </div>
+  </footer>
+
+  <script src="js/box.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/box-builder.js"></script>
+</body>
+</html>

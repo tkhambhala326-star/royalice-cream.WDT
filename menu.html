@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu | Royal Ice-Cream</title>
+  <meta name="description" content="Explore scoops, sundaes, tubs and sorbets from Royal Ice-Cream. Filter by category and dietary tags." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Royal <span>Ice-Cream</span></a>
+      <button class="menu-toggle" data-menu-toggle aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="box-builder.html">Build Your Box</a>
+        <a href="story.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn-icon" data-theme-toggle aria-label="Toggle theme" type="button"></button>
+        <a href="box-builder.html" class="btn-icon" aria-label="Your ice-cream box">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="badge" data-box-badge style="display:none">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1 class="section-title">Our Menu</h1>
+      <p class="section-sub">Scoops, sundaes, tubs and sorbets — all prices in ₹. Add favourites to your box.</p>
+
+      <div class="filters">
+        <button type="button" class="filter-btn active" data-filter-group="category" data-value="all">All</button>
+        <button type="button" class="filter-btn" data-filter-group="category" data-value="scoops">Scoops</button>
+        <button type="button" class="filter-btn" data-filter-group="category" data-value="sundaes">Sundaes</button>
+        <button type="button" class="filter-btn" data-filter-group="category" data-value="tubs">Tubs</button>
+        <button type="button" class="filter-btn" data-filter-group="category" data-value="sorbets">Sorbets</button>
+
+        <div class="search-wrap">
+          <input type="search" id="menu-search" placeholder="Search flavours…" aria-label="Search flavours" />
+        </div>
+
+        <div class="card-style-toggle">
+          <button type="button" class="filter-btn" data-card-style="light">Light cards</button>
+          <button type="button" class="filter-btn" data-card-style="dark">Dark cards</button>
+        </div>
+      </div>
+
+      <div class="filters" style="margin-top:-0.5rem">
+        <span style="font-size:0.85rem;color:var(--text-muted);margin-right:0.35rem">Tags:</span>
+        <button type="button" class="filter-btn active" data-filter-group="tag" data-value="all">All</button>
+        <button type="button" class="filter-btn" data-filter-group="tag" data-value="best-seller">Best Seller</button>
+        <button type="button" class="filter-btn" data-filter-group="tag" data-value="eggless">Eggless</button>
+        <button type="button" class="filter-btn" data-filter-group="tag" data-value="nut-free">Nut-Free</button>
+        <button type="button" class="filter-btn" data-filter-group="tag" data-value="seasonal">Seasonal</button>
+      </div>
+
+      <div id="menu-grid" class="card-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">Royal Ice-Cream</div>
+      <div class="footer-links">
+        <a href="menu.html">Menu</a>
+        <a href="box-builder.html">Build Your Box</a>
+        <a href="story.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-copy">© 2026 Royal Ice-Cream. All rights reserved. Prices in ₹.</div>
+    </div>
+  </footer>
+
+  <script src="js/box.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
